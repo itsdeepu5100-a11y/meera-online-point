@@ -89,6 +89,6 @@ input.addEventListener('input',()=>{suggestions.classList.toggle('show',input.va
 input.addEventListener('focus',()=>{if(input.value.trim())suggestions.classList.add('show');});
 document.addEventListener('click',e=>{if(!e.target.closest('.hero-panel'))suggestions.classList.remove('show');});
 document.querySelectorAll('.suggestion').forEach(item=>item.addEventListener('click',()=>goSearch(item.dataset.query)));
-</script>
+</script><script src="site-connect.js"></script>
 </body>
 </html>
