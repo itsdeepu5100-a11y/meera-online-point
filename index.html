@@ -1,94 +1,332 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Meera Local | Uttar Pradesh</title>
+<title>Meera Online Point Hardoi | Online Services</title>
 <style>
-:root{--navy:#12345a;--blue:#145da0;--light:#f3f6fa;--line:#dce3eb;--ink:#172b42;--muted:#65758a;--gold:#f0b323}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--light);color:var(--ink)}
-a{text-decoration:none;color:inherit}button,input{font:inherit}
-.top-strip{background:#0c2745;color:#eaf2fb;padding:8px 5%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{background:white;border-bottom:1px solid var(--line)}.head{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border-radius:10px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:800;font-size:24px}.brand strong{display:block;font-size:22px;color:var(--navy);letter-spacing:.4px}.brand small{color:var(--muted);font-size:12px}
-nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:600;color:#30465f}nav a:hover{color:var(--blue)}
-.auth{display:flex;gap:9px}.btn{border:1px solid var(--blue);border-radius:6px;padding:10px 15px;font-weight:700;font-size:13px;cursor:pointer}.btn.primary{background:var(--blue);color:white}.btn.outline{background:white;color:var(--blue)}
-.hero{background:linear-gradient(120deg,#12345a,#1b6098);color:white;padding:44px 22px}.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.4fr .8fr;gap:35px;align-items:center}.eyebrow{color:#d7e9fa;font-size:13px;font-weight:700;letter-spacing:1px}.hero h1{font-size:34px;line-height:1.25;margin:12px 0}.hero p{color:#e0edf8;line-height:1.7;margin:0;max-width:680px}
-.hero-panel{background:white;color:var(--ink);border-radius:10px;padding:20px;box-shadow:0 12px 30px #001a3340;position:relative}.hero-panel h3{margin:0 0 14px;font-size:17px}.search{display:flex;gap:8px}.search input{min-width:0;flex:1;padding:12px;border:1px solid var(--line);border-radius:6px;font-size:14px}.search button{background:var(--blue);color:white;border:0;border-radius:6px;padding:0 16px;font-weight:700;cursor:pointer}.hint{font-size:11px;color:var(--muted);margin-top:10px}
-.suggestions{display:none;position:absolute;left:20px;right:20px;top:104px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 24px #001a3322;z-index:10;overflow:hidden}.suggestions.show{display:block}.suggestion{display:flex;align-items:center;gap:11px;padding:12px 13px;color:var(--ink);font-size:13px;cursor:pointer;border-bottom:1px solid #edf0f4}.suggestion:last-child{border-bottom:0}.suggestion:hover{background:#f2f7fc}.suggestion small{display:block;color:var(--muted);margin-top:3px}.s-icon{width:34px;height:34px;border-radius:7px;background:#eaf2fa;display:grid;place-items:center;font-size:17px}
-main{max-width:1120px;margin:28px auto;padding:0 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.section-head h2{font-size:21px;margin:0;color:var(--navy)}.section-head p{font-size:13px;color:var(--muted);margin:5px 0 0}
-.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:white;border:1px solid var(--line);border-radius:9px;padding:18px;display:flex;align-items:center;gap:14px;min-height:86px;transition:.15s}.service:hover{border-color:#8fb5d8;box-shadow:0 5px 18px #163c5e12}.service-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:8px;background:#eaf2fa;font-size:21px}.service b{display:block;font-size:15px}.service small{display:block;color:var(--muted);font-size:12px;margin-top:5px}
-.notice{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:7px;padding:15px 17px;margin:24px 0;font-size:13px;line-height:1.6;color:#4b5d70}
-.help-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.help{background:white;border:1px solid var(--line);border-radius:9px;padding:18px}.help h3{font-size:15px;color:var(--navy);margin:0 0 8px}.help p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
-footer{margin-top:36px;background:#0c2745;color:#e6eef7;padding:26px 22px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12px;line-height:1.7}.foot strong{font-size:15px}.foot-links{display:flex;gap:16px;flex-wrap:wrap}.foot a:hover{text-decoration:underline}
-@media(max-width:760px){.head{align-items:flex-start;flex-wrap:wrap}.head nav{order:3;width:100%;overflow:auto;gap:18px;padding:8px 0}.hero-inner{grid-template-columns:1fr}.hero h1{font-size:27px}.service-grid{grid-template-columns:repeat(2,1fr)}.help-grid{grid-template-columns:1fr}.top-strip{justify-content:center}}
-@media(max-width:440px){.service-grid{grid-template-columns:1fr}.auth{width:100%}.auth .btn{flex:1;text-align:center}.search{flex-direction:column}.search button{padding:12px}.section-head{align-items:flex-start;flex-direction:column}.suggestions{top:145px}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#172033}
+a{text-decoration:none;color:inherit}
+.container{width:min(1180px,92%);margin:auto}
+.topbar{background:#102a43;color:#fff;font-size:13px;padding:8px 0}
+.topbar .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid #e7ebf2;position:sticky;top:0;z-index:10}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;color:#102a43}
+.logo-mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#0b6efd,#18b981);display:grid;place-items:center;color:white;font-weight:900}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:14px;color:#39475a;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;padding:11px 17px;font-weight:700;cursor:pointer}
+.btn-primary{background:#0b6efd;color:#fff}
+.btn-light{background:#eef4ff;color:#0b5ed7}
+.hero{background:linear-gradient(135deg,#0b6efd 0%,#123b72 55%,#102a43 100%);color:#fff;padding:52px 0 46px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:35px;align-items:center}
+.hero h1{font-size:40px;line-height:1.12;margin-bottom:14px}
+.hero p{font-size:17px;line-height:1.65;color:#e7efff;max-width:650px}
+.search{margin-top:25px;background:#fff;padding:7px;border-radius:10px;display:flex;max-width:650px}
+.search input{border:0;outline:0;flex:1;padding:12px;font-size:15px}
+.search button{border:0;background:#0b6efd;color:#fff;border-radius:7px;padding:0 22px;font-weight:700}
+.hero-card{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:25px}
+.hero-card h3{margin-bottom:15px}
+.hero-card p{font-size:14px;margin-bottom:15px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:#fff;color:#102a43;border-radius:10px;padding:13px;text-align:center}
+.stat b{display:block;font-size:20px}.stat span{font-size:11px;color:#667085}
+.section{padding:38px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
+.section-head h2{font-size:26px}.section-head p{color:#667085;font-size:14px;margin-top:5px}
+.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cat{background:#fff;border:1px solid #e6eaf0;border-radius:12px;padding:16px;text-align:center;font-weight:700;font-size:13px;box-shadow:0 2px 8px rgba(16,42,67,.04)}
+.cat span{display:block;font-size:25px;margin-bottom:8px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:#fff;border:1px solid #e4e8ef;border-radius:13px;padding:17px;display:flex;flex-direction:column;min-height:154px;box-shadow:0 3px 12px rgba(16,42,67,.05)}
+.card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.number{font-size:12px;color:#87909e;background:#f1f4f8;border-radius:5px;padding:4px 7px}
+.service{font-size:15px;font-weight:800;line-height:1.35}
+.price{font-size:19px;color:#0b6efd;font-weight:900;margin:12px 0}
+.card-bottom{margin-top:auto;display:flex;gap:8px}
+.card-bottom .btn{flex:1;font-size:12px;padding:9px}
+.note{background:#fff;border-left:4px solid #0b6efd;padding:16px;margin-top:22px;border-radius:8px;color:#556070;font-size:13px;line-height:1.6}
+footer{background:#102a43;color:#dce7f3;padding:35px 0;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3,footer h4{color:#fff;margin-bottom:12px}
+footer p,footer a{font-size:13px;line-height:1.8;color:#c6d3e0}
+.mobile-cta{display:none}
+@media(max-width:850px){
+.hero-grid{grid-template-columns:1fr}.categories{grid-template-columns:repeat(3,1fr)}.services{grid-template-columns:repeat(2,1fr)}
+nav a{display:none}
+}
+/* Order modal */
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100;align-items:center;justify-content:center;padding:18px}
+.modal-box{background:#fff;width:min(520px,100%);max-height:92vh;overflow:auto;border-radius:15px;padding:22px}
+.modal-head{display:flex;justify-content:space-between;gap:15px;margin-bottom:15px}
+.modal-head h2{font-size:23px}.modal-head p{color:#667085;font-size:13px;margin-top:4px}
+.close{border:0;background:#f1f3f6;width:34px;height:34px;border-radius:50%;font-size:23px;cursor:pointer}
+.modal-box label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid #d8dee8;border-radius:8px;padding:11px;font-size:14px;outline:0;font-family:inherit}
+.modal-box input:focus,.modal-box textarea:focus{border-color:#0b6efd}
+.modal-box input[readonly]{background:#f4f7fb;color:#334155;font-weight:700}
+.submit-btn{width:100%;margin-top:16px}
+@media(max-width:560px){
+.topbar .container{justify-content:center}.hero{padding:35px 0}.hero h1{font-size:30px}
+.categories{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:1fr}
+.section{padding:28px 0}.footer-grid{grid-template-columns:1fr}
+.search{flex-direction:column;background:transparent;padding:0;gap:8px}.search input{border-radius:8px}.search button{height:44px}
+.mobile-cta{display:block;position:fixed;bottom:14px;left:4%;right:4%;z-index:20}.mobile-cta a{display:block;text-align:center;background:#18b981;color:#fff;border-radius:30px;padding:13px;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+}
 </style>
 </head>
 <body>
-<div class="top-strip"><span>MEERA LOCAL • उत्तर प्रदेश</span><span>एक स्थान पर स्थानीय सेवाएँ और दुकानें</span></div>
+
+<div class="topbar">
+  <div class="container">
+    <span>📍 Hardoi, Uttar Pradesh • घर बैठे Online Services</span>
+    <span>📞 Call / WhatsApp: 9335779880</span>
+  </div>
+</div>
+
 <header>
- <div class="head">
-  <a class="brand" href="index.html"><span class="mark">M</span><span><strong>MEERA LOCAL</strong><small>उत्तर प्रदेश की Local Services</small></span></a>
-  <nav><a href="index.html">Home</a><a href="#services">Services</a><a href="businesses.html">Shops & Businesses</a><a href="#help">Help</a></nav>
-  <div class="auth"><a class="btn outline" href="login.html">Login</a><a class="btn primary" href="signup.html">Sign Up</a></div>
- </div>
+  <div class="container nav">
+    <a class="logo" href="#">
+      <span class="logo-mark">M</span>
+      <span>MEERA ONLINE POINT</span>
+    </a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#financial-services">Financial Services</a>
+      <a class="btn btn-primary" href="https://wa.me/919335779880" target="_blank">WhatsApp</a>
+    </nav>
+  </div>
 </header>
+
+<main id="home">
 <section class="hero">
- <div class="hero-inner">
-  <div><div class="eyebrow">MEERA LOCAL • UTTAR PRADESH</div><h1>उत्तर प्रदेश की Local Services</h1><p>अपने शहर की दुकानें, स्थानीय सेवाएँ और जरूरी सुविधाएँ एक ही जगह खोजें। दुकान, product या service का नाम लिखें और खोज शुरू करें।</p></div>
-  <div class="hero-panel">
-   <h3>दुकान, Product या Service खोजें</h3>
-   <form class="search" id="searchForm"><input id="q" type="search" autocomplete="off" placeholder="जैसे: Meera Online Point, PAN Card, Mobile Shop"><button type="submit">Search</button></form>
-   <div class="hint">दुकान का नाम, सेवा, product या category लिखें।</div>
-   <div class="suggestions" id="suggestions">
-    <div class="suggestion" data-query="Meera Online Point"><span class="s-icon">🏪</span><span><b>Meera Online Point</b><small>Digital Service Center • Hardoi</small></span></div>
-    <div class="suggestion" data-query="PAN Card"><span class="s-icon">🪪</span><span><b>PAN Card</b><small>PAN Card services खोजें</small></span></div>
-    <div class="suggestion" data-query="Aadhaar"><span class="s-icon">🆔</span><span><b>Aadhaar Services</b><small>Aadhaar services खोजें</small></span></div>
-    <div class="suggestion" data-query="Railway Ticket"><span class="s-icon">🚆</span><span><b>Railway Ticket</b><small>Ticket booking services खोजें</small></span></div>
-    <div class="suggestion" data-query="Mobile Shop"><span class="s-icon">📱</span><span><b>Mobile Shop</b><small>Mobile shops खोजें</small></span></div>
-    <div class="suggestion" data-query="Online Forms"><span class="s-icon">📄</span><span><b>Online Forms</b><small>Form filling services खोजें</small></span></div>
-   </div>
+<div class="container hero-grid">
+<div>
+  <h1>Online Services, अब घर बैठे</h1>
+  <p>Hardoi, Uttar Pradesh में Meera Online Point से विभिन्न सरकारी, दस्तावेज़, आवेदन, प्रिंटिंग और अन्य ऑनलाइन सेवाओं के लिए संपर्क करें। अपनी जरूरत की service खोजें और सीधे order करें।</p>
+  <div class="search">
+    <input id="searchBox" type="search" placeholder="Search service... जैसे PAN, Aadhaar, Scholarship">
+    <button onclick="searchServices()">Search</button>
   </div>
- </div>
+</div>
+<div class="hero-card">
+  <h3>Meera Online Point</h3>
+  <p>आपको किसी online काम के लिए अनावश्यक रूप से बाहर जाने की जरूरत नहीं। Service चुनें और हमसे संपर्क करें।</p>
+  <div class="stats">
+    <div class="stat"><b>49+</b><span>Listed Services</span></div>
+    <div class="stat"><b>₹20+</b><span>Starting Price</span></div>
+    <div class="stat"><b>24×7</b><span>Contact Support</span></div>
+  </div>
+</div>
+</div>
 </section>
-<main>
- <section id="services">
-  <div class="section-head"><div><h2>हमारी Services & Categories</h2><p>अपनी जरूरत की category चुनें या ऊपर Search करें।</p></div></div>
-  <div class="service-grid">
-   <a class="service" href="businesses.html?q=Local%20Shops"><span class="service-icon">🏪</span><span><b>Local Shops</b><small>अपने शहर की दुकानें खोजें</small></span></a>
-   <a class="service" href="businesses.html?q=Local%20Services"><span class="service-icon">🧰</span><span><b>Local Services</b><small>स्थानीय service providers</small></span></a>
-   <a class="service" href="businesses.html?q=Home%20Services"><span class="service-icon">🏠</span><span><b>Home Services</b><small>घर से जुड़ी सेवाएँ</small></span></a>
-   <a class="service" href="businesses.html?q=Food"><span class="service-icon">🍲</span><span><b>Food & Daily Needs</b><small>खाना और रोजमर्रा की जरूरतें</small></span></a>
-   <a class="service" href="businesses.html?q=Shopping"><span class="service-icon">🛍️</span><span><b>Local Shopping</b><small>स्थानीय products और shopping</small></span></a>
-   <a class="service" href="businesses.html?q=Meera%20Online%20Point"><span class="service-icon">💻</span><span><b>Meera Online Point</b><small>Digital & Government Services</small></span></a>
+
+<section class="section">
+<div class="container">
+<div class="section-head">
+<div><h2>Services by Category</h2><p>अपनी जरूरत के अनुसार service चुनें</p></div>
+</div>
+<div class="categories">
+<div class="cat"><span>🪪</span>PAN & Aadhaar</div>
+<div class="cat"><span>📄</span>Certificates</div>
+<div class="cat"><span>🎓</span>Scholarship</div>
+<div class="cat"><span>🌾</span>PM Kisan</div>
+<div class="cat"><span>🖨️</span>Print & PDF</div>
+<div class="cat"><span>📝</span>Forms</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="services">
+<div class="container">
+<div class="section-head">
+<div><h2>All Services</h2><p>आपके दिए हुए service list के अनुसार</p></div>
+</div>
+<div id="serviceGrid" class="services"></div>
+<div class="note">नोट: अंतिम शुल्क service की प्रकृति/सरकारी शुल्क/प्रिंट आदि के अनुसार बदल सकता है। Order करने से पहले Meera Online Point से पुष्टि करें।</div>
+</div>
+</section>
+
+
+<section class="section" id="financial-services">
+<div class="container">
+<div class="section-head">
+<div>
+<h2>Financial Services</h2>
+<p>Meera Online Point की तरफ से Credit Card और Account Services</p>
+</div>
+</div>
+
+<div class="services">
+  <div class="card">
+    <div class="card-top">
+      <div class="service">💳 Credit Card Services</div>
+      <span class="number">01</span>
+    </div>
+    <div class="price">Apply / Enquiry</div>
+    <p style="font-size:13px;color:#667085;line-height:1.5;margin-bottom:12px;">
+      Credit Card options और application assistance के लिए Meera Online Point से संपर्क करें।
+    </p>
+    <div class="card-bottom">
+      <button class="btn btn-light" onclick="openOrder('Credit Card Services','Apply / Enquiry')">Order / Enquiry</button>
+    </div>
   </div>
- </section>
- <div class="notice"><b>Search कैसे काम करेगा?</b> Customer दुकान, service, product या category खोज सकेगा। Search results में केवल वास्तविक और Admin-approved businesses दिखाए जाने चाहिए। Login करके customer अपनी orders और account information manage कर सकेगा।</div>
- <section id="help">
-  <div class="section-head"><div><h2>Meera Local का उपयोग</h2><p>Customers, shop owners और service providers के लिए।</p></div></div>
-  <div class="help-grid">
-   <div class="help"><h3>Customers</h3><p>Login या Sign Up करके services खोजें और अपनी orders तथा account information manage करें।</p></div>
-   <div class="help"><h3>Shop Owners</h3><p>अपनी दुकान register करें। विवरण की जाँच और Admin approval के बाद listing उपलब्ध होगी।</p></div>
-   <div class="help"><h3>Service Providers</h3><p>स्थानीय services देने के लिए registration करें और अपने account से जानकारी manage करें।</p></div>
+
+  <div class="card">
+    <div class="card-top">
+      <div class="service">🏦 Account Services</div>
+      <span class="number">02</span>
+    </div>
+    <div class="price">Apply / Enquiry</div>
+    <p style="font-size:13px;color:#667085;line-height:1.5;margin-bottom:12px;">
+      उपलब्ध account services की जानकारी और application assistance के लिए Meera Online Point से संपर्क करें।
+    </p>
+    <div class="card-bottom">
+      <button class="btn btn-light" onclick="openOrder('Account Services','Apply / Enquiry')">Order / Enquiry</button>
+    </div>
   </div>
- </section>
+</div>
+
+<div class="note">
+  <strong>महत्वपूर्ण:</strong> Financial products की eligibility, approval, interest/charges और final terms संबंधित bank/financial institution के नियमों के अनुसार होंगे। Meera Online Point application/enquiry में सहायता करेगा।
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="container">
+<div class="section-head"><div><h2>Meera Online Point</h2><p>Simple • Convenient • Local Online Service</p></div></div>
+<div class="note">अब किसी भी online काम को कराने के लिए कहीं जाने की जरूरत नहीं। घर बैठे या अपने जरूरी काम करते हुए Meera Online Point से Call / WhatsApp के माध्यम से संपर्क करें।</div>
+</div>
+</section>
 </main>
-<footer><div class="foot"><div><strong>MEERA LOCAL</strong><br>हर local जरूरत, एक जगह।</div><div class="foot-links"><a href="businesses.html">Find Businesses</a><a href="online-point.html">Meera Online Point</a><a href="add-shop.html">Add Your Shop</a><a href="contact.html">Contact</a></div><div>Hardoi, Uttar Pradesh • शुरुआत Hardoi से<br>© 2026 Meera Local. All rights reserved.</div></div></footer>
+
+<footer id="contact">
+<div class="container footer-grid">
+<div>
+<h3>MEERA ONLINE POINT</h3>
+<p>Hardoi, Uttar Pradesh में Online services और digital सहायता के लिए संपर्क करें।</p>
+<p>📞 9335779880</p>
+</div>
+<div>
+<h4>Quick Links</h4>
+<p><a href="#home">Home</a><br><a href="#services">Services</a><br><a href="#about">About</a></p>
+</div>
+<div>
+<h4>Contact</h4>
+<p>Call / WhatsApp: 9335779880</p>
+<p>Order के लिए service का नाम भेजें।</p>
+</div>
+</div>
+</footer>
+
+<div class="mobile-cta">
+<a href="#services">🛒 Service Order करें</a>
+</div>
+
+<div id="orderModal" class="modal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div><h2>Order Details</h2><p>अपनी जानकारी भरें</p></div>
+      <button class="close" onclick="closeOrder()">×</button>
+    </div>
+    <form id="orderForm" onsubmit="submitOrder(event)">
+      <label>Customer Name *</label>
+      <input id="customerName" required placeholder="अपना नाम">
+
+      <label>Mobile Number *</label>
+      <input id="customerMobile" required type="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" placeholder="10 digit mobile number">
+
+      <label>Selected Order *</label>
+      <input id="selectedOrder" readonly>
+
+      <label>Address *</label>
+      <textarea id="customerAddress" required rows="3" placeholder="पूरा पता"></textarea>
+
+      <label>Additional Details</label>
+      <textarea id="orderDetails" rows="3" placeholder="कोई अतिरिक्त जानकारी हो तो लिखें"></textarea>
+
+      <button class="btn btn-primary submit-btn" type="submit">Confirm & Send on WhatsApp</button>
+    </form>
+  </div>
+</div>
+
 <script>
-const input=document.getElementById('q');
-const suggestions=document.getElementById('suggestions');
-function goSearch(value){
- const q=(value||'').trim();
- if(!q){location.href='businesses.html';return;}
- if(/meera\s*online\s*point/i.test(q)){location.href='online-point.html';return;}
- location.href='businesses.html?q='+encodeURIComponent(q);
+const services = [
+["3","NEW PAN CARD","₹180"],["4","PAN CARD UPDATE","₹200"],["5","INCOME","₹70"],
+["6","DOMICILE","₹70"],["7","CASTE (STATE)","₹70"],["8","CASTE (CENTRAL)","₹100"],
+["9","FORM FILLING","₹100"],["10","OTR ANY","₹30"],["11","LEMINATION A4","₹20"],
+["12","LEMINATION CARD","₹10"],["13","VOTAR CARD","₹100"],["14","VOTAR CARD UPDATE NUMBER","₹50"],
+["15","VOTAR CARD UPDATE","₹100"],["16","SUMANGLA YOJNA","₹150"],["17","PENSION","₹100"],
+["18","PARIVARIK LABH","₹150"],["19","SHADI FORM","₹100"],["20","VIKLANG PRAMAN","₹100"],
+["21","SEWAYOJAN","₹150"],["22","LEARNING DRIVING LICENCE","₹100"],["23","ADHAR ADDRESS UPDATE","₹200"],
+["24","LIGHT CONNECTION","₹100"],["25","RATION CARD","₹100"],["26","SCHOLARSHIP HIGH SCHOOL","₹100"],
+["27","SCHOLARSHIP INTERMEDIATE","₹150"],["28","SCHOLARSHIP INTERMEDIATE ABOVE","₹150"],
+["29","RTE UP ADMISSION","₹100"],["30","NVS ADMISSION","₹100"],["31","SAHARA REFUND","₹100"],
+["32","PM KISAN","₹100"],["33","PM KISAN KYC","₹50"],["34","PM KISAN UPDATE MOBILE NUMBER","₹50"],
+["35","PM KISAN / PENSION STATUS","₹20"],["36","ANY OTHER STATUS","₹20"],
+["37","ADMIT CARD DOWNLOAD B/W PRINT","₹15"],["38","COLOUR PRINT PLAIN PAPER","₹15"],
+["39","B/W PRINT PLAIN PAPER PDF","₹5 / PAGE"],["40","JPG, JPEG, PNG PRINT PLAIN PAPER","₹10 / PAGE"],
+["41","E SHARM CARD","₹50"],["42","LABOUR CARD","₹150"],["43","BHULEKH APRAMNIT","₹5 / PAGE"],
+["44","BHULEKH PRAMNIT","₹70 / GATA NUMBER"],["45","UPSC FORM","₹150"],["46","UPSSSC FORM","₹150"],
+["47","POLICE VERIFICATION","₹100"],["48","JAN SUNWAAYI","₹100"],["49","HASTH REKHA REPORT","₹100"],
+["50","KUNDALI REPORT","₹150"],["51","OTHER SERVICE","ACCORDING TO SERVICE"]
+];
+
+function renderServices(list=services){
+ const grid=document.getElementById("serviceGrid");
+ grid.innerHTML="";
+ list.forEach(s=>{
+   const msg=encodeURIComponent("Namaste Meera Online Point, mujhe "+s[1]+" service karwani hai.");
+   grid.innerHTML+=`
+   <div class="card">
+     <div class="card-top"><div class="service">${s[1]}</div><span class="number">${s[0]}</span></div>
+     <div class="price">${s[2]}</div>
+     <div class="card-bottom">
+       <button class="btn btn-light" onclick="openOrder('${s[1].replace(/'/g, "\\'")}','${s[2]}')">Order Now</button>
+     </div>
+   </div>`;
+ });
 }
-document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();goSearch(input.value);});
-input.addEventListener('input',()=>{suggestions.classList.toggle('show',input.value.trim().length>0);});
-input.addEventListener('focus',()=>{if(input.value.trim())suggestions.classList.add('show');});
-document.addEventListener('click',e=>{if(!e.target.closest('.hero-panel'))suggestions.classList.remove('show');});
-document.querySelectorAll('.suggestion').forEach(item=>item.addEventListener('click',()=>goSearch(item.dataset.query)));
-</script><script src="site-connect.js"></script>
+function openOrder(service, price){
+  document.getElementById("selectedOrder").value = service + " - " + price;
+  document.getElementById("orderModal").style.display = "flex";
+  document.getElementById("customerName").focus();
+}
+function closeOrder(){
+  document.getElementById("orderModal").style.display = "none";
+}
+function submitOrder(e){
+  e.preventDefault();
+  const name=document.getElementById("customerName").value.trim();
+  const mobile=document.getElementById("customerMobile").value.trim();
+  const order=document.getElementById("selectedOrder").value.trim();
+  const address=document.getElementById("customerAddress").value.trim();
+  const details=document.getElementById("orderDetails").value.trim();
+
+  const text =
+    "MEERA ONLINE POINT - NEW ORDER%0A%0A" +
+    "Customer Name: " + encodeURIComponent(name) + "%0A" +
+    "Mobile Number: " + encodeURIComponent(mobile) + "%0A" +
+    "Selected Order: " + encodeURIComponent(order) + "%0A" +
+    "Address: " + encodeURIComponent(address) +
+    (details ? "%0AAdditional Details: " + encodeURIComponent(details) : "");
+
+  window.open("https://wa.me/919335779880?text="+text, "_blank");
+}
+function searchServices(){
+ const q=document.getElementById("searchBox").value.toLowerCase().trim();
+ const filtered=services.filter(s=>(s[1]+" "+s[2]).toLowerCase().includes(q));
+ renderServices(filtered);
+ document.getElementById("services").scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("searchBox").addEventListener("keydown",e=>{if(e.key==="Enter")searchServices()});
+renderServices();
+</script>
 </body>
 </html>
