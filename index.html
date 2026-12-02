@@ -132,17 +132,54 @@ nav a{display:none}
 <div><h2>Services by Category</h2><p>अपनी जरूरत के अनुसार service चुनें</p></div>
 </div>
 <div class="categories">
-<div class="cat"><span>🪪</span>PAN & Aadhaar</div>
-<div class="cat"><span>📄</span>Certificates</div>
-<div class="cat"><span>🎓</span>Scholarship</div>
-<div class="cat"><span>🌾</span>PM Kisan</div>
-<div class="cat"><span>🖨️</span>Print & PDF</div>
-<div class="cat"><span>📝</span>Forms</div>
+<div class="cat" onclick="openServices()"><span>🪪</span>PAN & Aadhaar</div>
+<div class="cat" onclick="openServices()"><span>📄</span>Certificates</div>
+<div class="cat" onclick="openServices()"><span>🎓</span>Scholarship</div>
+<div class="cat" onclick="openServices()"><span>🌾</span>PM Kisan</div>
+<div class="cat" onclick="openServices()"><span>🖨️</span>Print & PDF</div>
+<div class="cat" onclick="openServices()"><span>📝</span>Forms</div>
 </div>
 </div>
 </section>
 
-<section class="section" id="services">
+
+<section class="section" id="service-details" style="display:none;background:#fff;">
+<div class="container">
+<div class="section-head">
+<div>
+<h2 id="detailsTitle">Service Details</h2>
+<p id="detailsSubtitle">Service की पूरी जानकारी</p>
+</div>
+<button class="btn btn-light" onclick="closeServiceDetails()">← Back to Services</button>
+</div>
+<div class="card" style="max-width:850px;margin:auto;">
+  <div class="card-top">
+    <div class="service" id="detailsName"></div>
+    <span class="number" id="detailsNumber"></span>
+  </div>
+  <div class="price" id="detailsPrice"></div>
+  <div id="detailsText" style="font-size:14px;color:#556070;line-height:1.7;margin:8px 0 18px;"></div>
+  <div class="card-bottom">
+    <button class="btn btn-primary" id="detailsOrderBtn">Order Now</button>
+  </div>
+</div>
+</div>
+</section>
+
+
+<section class="section" id="service-menu">
+<div class="container">
+<div class="section-head">
+<div>
+<h2>Our Online Services</h2>
+<p>अपनी जरूरत की service देखने के लिए नीचे क्लिक करें</p>
+</div>
+<button class="btn btn-primary" onclick="openServices()">View All Services</button>
+</div>
+</div>
+</section>
+
+<section class="section" id="services" style="display:none;">
 <div class="container">
 <div class="section-head">
 <div><h2>All Services</h2><p>आपके दिए हुए service list के अनुसार</p></div>
@@ -213,17 +250,71 @@ nav a{display:none}
 <p>Hardoi, Uttar Pradesh में Online services और digital सहायता के लिए संपर्क करें।</p>
 <p>📞 9335779880</p>
 </div>
+
 <div>
 <h4>Quick Links</h4>
-<p><a href="#home">Home</a><br><a href="#services">Services</a><br><a href="#about">About</a></p>
+<p>
+<a href="#home">Home</a><br>
+<a href="#services">Services</a><br>
+<a href="#financial-services">Financial Services</a><br>
+<a href="#about" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'});return false;">About Us</a><br>
+<a href="#contact">Contact Us</a>
+</p>
 </div>
+
 <div>
-<h4>Contact</h4>
-<p>Call / WhatsApp: 9335779880</p>
-<p>Order के लिए service का नाम भेजें।</p>
+<h4>Important Policies</h4>
+<p>
+<a href="#privacy-policy" onclick="openPolicyPage('privacy-policy');return false;">Privacy Policy</a><br>
+<a href="#terms" onclick="openPolicyPage('terms');return false;">Terms & Conditions</a><br>
+<a href="#disclaimer" onclick="openPolicyPage('disclaimer');return false;">Disclaimer</a><br>
+<a href="#refund-policy" onclick="openPolicyPage('refund-policy');return false;">Refund / Cancellation Policy</a>
+</p>
 </div>
+</div>
+
+<div class="container" style="border-top:1px solid rgba(255,255,255,.15);margin-top:25px;padding-top:18px;text-align:center;">
+<p style="font-size:12px;color:#b9c8d8;">© 2026 Meera Online Point. All Rights Reserved.</p>
+<p style="font-size:11px;color:#8fa3b7;margin-top:6px;">All website content, branding, text and design are protected. Unauthorised copying or use is not permitted.</p>
 </div>
 </footer>
+
+<section class="section policy-page" id="privacy-policy" style="display:none;" style="background:#fff;">
+<div class="container">
+<div style="margin-bottom:15px;"><button class="btn btn-light" onclick="closePolicyPage('privacy-policy')">← Back to Home</button></div><div class="section-head"><div><h2>Privacy Policy</h2><p>Customer information का उपयोग और सुरक्षा</p></div></div>
+<div class="note">
+Meera Online Point service request को पूरा करने के लिए customer का नाम, mobile number, address और order/service details ले सकता है। यह जानकारी service processing, customer communication, order status और support के लिए उपयोग की जा सकती है। आवश्यक होने पर संबंधित service provider, bank, financial institution या authorised service portal के साथ केवल service process के लिए आवश्यक information share की जा सकती है। हम customer information को अनधिकृत access से बचाने के लिए उचित प्रयास करते हैं।
+</div>
+</div>
+</section>
+
+<section class="section policy-page" id="terms" style="display:none;" style="background:#f5f7fb;">
+<div class="container">
+<div style="margin-bottom:15px;"><button class="btn btn-light" onclick="closePolicyPage('terms')">← Back to Home</button></div><div class="section-head"><div><h2>Terms & Conditions</h2><p>Service use करने के नियम</p></div></div>
+<div class="note">
+Meera Online Point एक online service assistance platform है। Customer द्वारा दी गई information सही और complete होना आवश्यक है। सरकारी विभाग, bank, financial institution या अन्य third-party service की final approval, rejection, processing time और applicable charges संबंधित संस्था के नियमों के अनुसार होंगे। Customer को service शुरू होने से पहले applicable charges और required documents की जानकारी confirm कर लेनी चाहिए। गलत information या incomplete documents के कारण होने वाली समस्या के लिए संबंधित service rules लागू होंगे।
+</div>
+</div>
+</section>
+
+<section class="section policy-page" id="disclaimer" style="display:none;" style="background:#fff;">
+<div class="container">
+<div style="margin-bottom:15px;"><button class="btn btn-light" onclick="closePolicyPage('disclaimer')">← Back to Home</button></div><div class="section-head"><div><h2>Disclaimer</h2><p>Important information</p></div></div>
+<div class="note">
+Meera Online Point किसी सरकारी विभाग, bank, credit-card issuer या financial institution की official website नहीं है, जब तक किसी service के लिए स्पष्ट रूप से ऐसा न कहा गया हो। हम online application और service assistance प्रदान करते हैं। किसी government department, bank या financial institution द्वारा application approval, card issuance, account opening, subsidy, certificate या अन्य final decision की guarantee Meera Online Point नहीं देता। Credit Card और Account Services में eligibility, approval, interest, fees और final terms संबंधित bank/financial institution के नियमों के अनुसार होंगे।
+</div>
+</div>
+</section>
+
+<section class="section policy-page" id="refund-policy" style="display:none;" style="background:#f5f7fb;">
+<div class="container">
+<div style="margin-bottom:15px;"><button class="btn btn-light" onclick="closePolicyPage('refund-policy')">← Back to Home</button></div><div class="section-head"><div><h2>Refund / Cancellation Policy</h2><p>Order cancellation और refund के सामान्य नियम</p></div></div>
+<div class="note">
+Customer service शुरू होने से पहले cancellation के लिए Meera Online Point से संपर्क कर सकता है। यदि service processing शुरू हो चुकी है, third-party/government/bank charges जमा हो चुके हैं या service का काम पूरा हो चुका है, तो refund की उपलब्धता service की प्रकृति और वास्तविक खर्च पर निर्भर करेगी। किसी government, bank या third-party portal की fee को Meera Online Point अपनी तरफ से refund नहीं कर सकता, यदि वह fee संबंधित संस्था द्वारा non-refundable है। Refund request के लिए order details और payment information उपलब्ध कराना आवश्यक हो सकता है।
+</div>
+</div>
+</section>
+
 
 <div class="mobile-cta">
 <a href="#services">🛒 Service Order करें</a>
@@ -288,7 +379,7 @@ function renderServices(list=services){
      <div class="card-top"><div class="service">${s[1]}</div><span class="number">${s[0]}</span></div>
      <div class="price">${s[2]}</div>
      <div class="card-bottom">
-       <button class="btn btn-light" onclick="openOrder('${s[1].replace(/'/g, "\\'")}','${s[2]}')">Order Now</button>
+       <button class="btn btn-light" onclick="showServiceDetails('${s[0]}','${s[1].replace(/'/g, "\\'")}','${s[2]}')">View Details</button>
      </div>
    </div>`;
  });
@@ -318,6 +409,58 @@ function submitOrder(e){
     (details ? "%0AAdditional Details: " + encodeURIComponent(details) : "");
 
   window.open("https://wa.me/919335779880?text="+text, "_blank");
+}
+
+
+
+function openPolicyPage(id){
+  const sections = ["privacy-policy","terms","disclaimer","refund-policy"];
+  sections.forEach(x => {
+    const el = document.getElementById(x);
+    if(el) el.style.display = "none";
+  });
+
+  document.getElementById("service-menu").style.display = "none";
+  document.getElementById("services").style.display = "none";
+  document.getElementById("service-details").style.display = "none";
+
+  const target = document.getElementById(id);
+  if(target){
+    target.style.display = "block";
+    target.scrollIntoView({behavior:"smooth"});
+  }
+}
+function closePolicyPage(id){
+  const el = document.getElementById(id);
+  if(el) el.style.display = "none";
+  document.getElementById("service-menu").style.display = "block";
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function openServices(){
+  document.getElementById("service-menu").style.display = "none";
+  document.getElementById("services").style.display = "block";
+  document.getElementById("services").scrollIntoView({behavior:"smooth"});
+}
+function showServiceDetails(number, name, price){
+  document.getElementById("detailsNumber").textContent = number;
+  document.getElementById("detailsName").textContent = name;
+  document.getElementById("detailsTitle").textContent = name;
+  document.getElementById("detailsPrice").textContent = price;
+  document.getElementById("detailsText").innerHTML =
+    "इस service के लिए Meera Online Point से सहायता लेने हेतु पहले अपनी आवश्यक जानकारी और documents की उपलब्धता की पुष्टि करें। " +
+    "Service की processing, eligibility और final approval संबंधित विभाग/संस्था के नियमों के अनुसार होगी।";
+  document.getElementById("detailsOrderBtn").onclick = function(){
+    openOrder(name, price);
+  };
+
+  document.getElementById("services").style.display = "none";
+  document.getElementById("service-details").style.display = "block";
+  document.getElementById("service-details").scrollIntoView({behavior:"smooth"});
+}
+function closeServiceDetails(){
+  document.getElementById("service-details").style.display = "none";
+  document.getElementById("services").style.display = "block";
+  document.getElementById("services").scrollIntoView({behavior:"smooth"});
 }
 function searchServices(){
  const q=document.getElementById("searchBox").value.toLowerCase().trim();
